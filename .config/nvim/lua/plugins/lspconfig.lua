@@ -150,6 +150,8 @@ return {
         neocmake = {},
         rust_analyzer = {},
         slang_server = {},
+        bashls = {},
+        shellcheck = {},
         --
         -- Some languages (like typescript) have entire language plugins that can be useful:
         --    https://github.com/pmizio/typescript-tools.nvim
