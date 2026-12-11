@@ -163,3 +163,5 @@ if command -v uv-workon > /dev/null; then
 else
     echo >&2 'Need to `uv tool install uv-workon`'
 fi
+
+eval "$(uv generate-shell-completion zsh)"
