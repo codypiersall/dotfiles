@@ -144,8 +144,8 @@ return {
       ---@type table<string, vim.lsp.Config>
       local servers = {
         clangd = {},
-        -- ty = {},
-        -- gopls = {},
+        gitlab_ci_ls = {},
+        yamlls = {},
         pyright = {},
         neocmake = {},
         rust_analyzer = {},
@@ -153,8 +153,11 @@ return {
         tombi = {},
         bashls = {},
         shellcheck = {},
+        -- nix language server
         nil_ls = {},
-        
+        nixfmt = {},
+        -- ty = {},
+        -- gopls = {},
         --
         -- Some languages (like typescript) have entire language plugins that can be useful:
         --    https://github.com/pmizio/typescript-tools.nvim
